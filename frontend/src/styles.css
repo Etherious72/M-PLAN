@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --bg-color: #f5f7fb;
+  --card-bg: #ffffff;
+  --text-primary: #1f2d3d;
+  --text-secondary: #667085;
+  --border-color: #e4e7ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text-primary);
+  background: linear-gradient(180deg, #f9fbff 0%, var(--bg-color) 100%);
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.page-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.page-title {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.section-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}

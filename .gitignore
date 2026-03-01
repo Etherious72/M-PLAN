@@ -1,0 +1,21 @@
+.idea/
+
+# Logs
+*.log
+dev.out.log
+dev.err.log
+backend.out.log
+backend.err.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Backend
+backend/target/
+backend/task.db
+
+# OS files
+.DS_Store
+Thumbs.db
